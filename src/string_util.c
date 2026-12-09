@@ -87,3 +87,4 @@ double char_to_double(char *a){
     }
     return result;
 }
+

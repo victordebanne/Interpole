@@ -5,5 +5,5 @@ all :
 	gcc src/*.c -o bin/program 
 
 clean : 
-	rm -f /bin/program
+	rm -rf bin/
 
